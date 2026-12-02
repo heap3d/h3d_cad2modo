@@ -14,6 +14,7 @@
 		<source target="h3d_cad2modo/scripts/channel_key_reduce.py">scripts/channel_key_reduce.py</source>
 		<source target="h3d_cad2modo/scripts/channel_to_setup.py">scripts/channel_to_setup.py</source>
 		<source target="h3d_cad2modo/scripts/clean_part_tags.py">scripts/clean_part_tags.py</source>
+		<source target="h3d_cad2modo/scripts/count_selected_mask_items.py">scripts/count_selected_mask_items.py</source>
 		<source target="h3d_cad2modo/scripts/fix_chanmods.py">scripts/fix_chanmods.py</source>
 		<source target="h3d_cad2modo/scripts/fix_holes_unbridge.py">scripts/fix_holes_unbridge.py</source>
 		<source target="h3d_cad2modo/scripts/h3d_kit_constants.py">scripts/h3d_kit_constants.py</source>
